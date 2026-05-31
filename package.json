@@ -1,0 +1,14 @@
+{
+  "name": "velocity-web",
+  "version": "1.0.0",
+  "description": "Lightweight web framework with reactive data binding and component system",
+  "main": "dist/index.js",
+  "type": "module",
+  "scripts": {
+    "build": "node build.js",
+    "dev": "node dev-server.js"
+  },
+  "keywords": ["web", "framework", "reactive", "components"],
+  "author": "windowsupi",
+  "license": "ISC"
+}
